@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Kamu ✨</title>
+  <!-- Google Fonts Estetik -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Aurora & Bintang -->
+  <div class="aurora-bg">
+    <div class="aurora-blob blob-1"></div>
+    <div class="aurora-blob blob-2"></div>
+    <div class="aurora-blob blob-3"></div>
+  </div>
+  <div class="stars" id="stars"></div>
+  <div class="shooting-star"></div>
+
+  <div class="container">
+    <!-- Tampilan 1: Kartu Pembuka -->
+    <div class="envelope-card" id="startCard" onclick="openMessage()">
+      <div class="pulse-icon">💬</div>
+      <h1>My feeling</h1>
+      <p class="subtitle">Untuk Kamu, Lavanya Song.</p>
+    </div>
+
+    <!-- Tampilan 2: Isi Pesan -->
+    <div class="message-box" id="messageBox">
+      <span class="tag">Yang Sebenarnya Ingin Kukatakan ✨</span>
+      <div class="typing-text" id="typingText"></div>
+      <div class="btn-group" id="btnGroup">
+        <button class="btn-primary" onclick="spawnLove()">Makasih Udah Jujur ✨</button>
+        <button class="btn-secondary" onclick="replayText()">Baca Ulang ↻</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="function.js"></script>
+</body>
+</html>
+
+
